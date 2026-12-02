@@ -1,0 +1,23 @@
+Fictional classroom document. Calibration overview.
+Calibration compares sensor measurements with a known reference. A calibration report records the reference, date, and operator. Temperature drift can change a sensor reading over time. A repeated measurement can help identify drift. This guide contains no device-specific alarm recovery steps.
+
+Purpose of this general guide
+Calibration compares sensor measurements with a known reference. This document explains the classroom recordkeeping and review concepts surrounding that comparison. It does not define the meaning of every alarm code or describe the full operating limits of NX200 and NX300. A reader should use this general background to understand calibration language, then consult the appropriate model or alarm document for a specific claim. Broadly relevant text can be useful context without being the evidence that directly answers the user's question.
+
+Reference identity
+The reference should be identifiable in the calibration record. If a comparison is described without saying which reference was used, another reviewer may be unable to reconstruct what was compared. A reference image is one kind of resource mentioned in the fictional alarm guide. A saved inspection report is a different artifact with a different purpose. The presence of a file in a folder does not establish that it is the intended reference for a particular job. Record identity matters more than a filename that merely sounds appropriate.
+
+Repeated measurements
+A repeated measurement can help identify drift. The reviewer should compare measurements taken under documented conditions instead of treating repetition as automatic proof of correctness. Temperature drift can change a sensor reading over time. The classroom corpus does not specify numerical tolerances or environmental limits for the two cameras, so a question requesting those values should not be answered with invented numbers. A description of drift explains a concept; it is not a substitute for a device-specific acceptance criterion.
+
+Calibration records
+A calibration report records the reference, date, and operator. Keeping these fields together allows later review of the comparison activity. A date alone does not show which resource was used, and an operator name alone does not establish the result. Reviewers should distinguish the calibration record from a production inspection record that identifies an inspected part. Both may be reviewed in a spreadsheet application, but the corpus's statement about the NX200 inspection export format belongs to the reporting overview and Korean reporting instructions, not to this general guide.
+
+Reviewing uncertain results
+If two measurements differ, document the difference and the conditions visible in the record. Avoid changing the underlying observations to make them agree. A reviewer can ask whether the reference remained the same, whether the task changed, and whether the available metadata is complete. Those questions organize an investigation without assigning a cause that the evidence does not establish. The same discipline applies when an AI assistant answers from retrieved passages: related concepts may suggest useful questions, but they do not license an unsupported conclusion.
+
+Relationship to image limitations
+Calibration and image suitability are separate topics. The NX200 limitations manual discusses transparent coatings, reflective surfaces, conveyor vibration, and its visible-light boundary. The NX300 limitations manual discusses opaque dust, line of sight, and audio recording. A calibration paragraph may share vocabulary with those manuals while saying nothing about their model-specific restrictions. Repeating a calibration comparison should not be presented as eliminating every material or obstruction limitation. Retrieve the restriction itself before explaining whether it applies to the model named in a question.
+
+Documentation exercise
+Prepare a small classroom record describing a reference, comparison date, operator, and observed readings. Ask another student to explain which facts are documented and which are not. Then ask whether the record establishes an inspection report format, the meaning of ZX-417, or a camera's warranty period. Those are different questions requiring different evidence, and the supplied general record should not be stretched to answer them. The exercise encourages selecting a directly relevant passage rather than using the first result containing familiar technical words.

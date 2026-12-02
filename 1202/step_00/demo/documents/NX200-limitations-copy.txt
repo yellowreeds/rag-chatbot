@@ -1,0 +1,23 @@
+Fictional classroom document. NX200 coating inspection camera: limitations.
+The NX200 cannot inspect transparent coatings. Reflective surfaces require a matte reference patch. Images taken during conveyor vibration can be blurred. The camera operates with visible-light images, not X-rays. These limitations apply to NX200 only. The NX100 and NX300 are different products. Stop and consult the applicable real equipment manual for real operations.
+
+Scope of the limitation assessment
+This document explains constraints of the fictional NX200 visible-light coating inspection camera. It should be read after the overview, but its restrictions take precedence over an assumption that every completed capture is useful. The NX200 and NX300 share inspection terminology while using different imaging arrangements. A sentence about the infrared model must not be treated as an exception to an NX200 restriction. Always retain the model identifier when copying a limitation into a review note or answering a comparison question.
+
+Transparent coatings
+The NX200 cannot inspect transparent coatings. A transparent layer may allow the underlying surface to dominate the captured appearance, so a visible image is not sufficient evidence about that coating. Saving more records, exporting a CSV report, or restoring a missing reference image does not remove this restriction. For the classroom comparison, the NX300 specification describes a different capability involving transparent coatings. That fact belongs to NX300 and should not be inferred for the NX200 merely because the product identifiers look similar.
+
+Reflective surfaces and reference patches
+Reflective surfaces require a matte reference patch for NX200 inspection. The patch provides the reference condition discussed in this fictional workflow. A bright spot in a captured image can represent reflection rather than a visible coating defect. Reviewers should document the surface condition and whether the appropriate patch was present. They should not reinterpret every reflection as a defect or presume that an exported table verifies the capture conditions. The report communicates the observation; it does not certify that the image was suitable for the intended assessment.
+
+Movement and image quality
+Images taken during conveyor vibration can be blurred. The NX200 records what the capture shows, including a poorly defined boundary when motion affects the image. In a classroom review, compare a stable capture and an obviously blurred capture before accepting an apparent surface finding. A timestamp and part identifier help locate the image but do not correct its blur. Repeating calibration is a separate activity from resolving motion during capture. The calibration guide explains recordkeeping for that separate activity and should not be mistaken for a universal remedy.
+
+Visible-light boundary
+The NX200 operates with visible-light images, not X-rays. Its inspection record should therefore be interpreted as evidence about visible surface appearance under the stated conditions. It does not establish an internal material structure merely because a part has a complete digital record. Likewise, the use of an infrared module in NX300 does not describe the NX200. Answers should connect each imaging method to the model named in its source. A general description of camera technology cannot substitute for an explicit product-specific limitation.
+
+Separating constraints from alarms
+A limitation describes what the inspection method can assess under certain conditions. An alarm identifies a reported operational state. ZX-417 concerns a missing calibration reference image; it does not mean that the NX200 has suddenly acquired support for a restricted material. A networking timeout is another distinct event. When explaining an unsuccessful inspection, identify whether the available evidence concerns surface suitability, image motion, a reference resource, or communication. Mixing these categories produces a plausible sounding explanation that may not answer the actual question.
+
+Evidence review checklist
+A useful NX200 review records the model, coating type, reflection conditions, reference patch, capture stability, and original image. Keep those observations attached to the same inspection record. If a question asks for limitations, summarize the transparent-coating restriction, reflection requirement, vibration issue, and visible-light boundary with source references. If the question asks for reporting, move to the overview instead. The same passage need not answer every question containing the product name. This distinction is central to choosing evidence rather than collecting generally related text.

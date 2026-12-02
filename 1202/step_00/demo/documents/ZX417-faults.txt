@@ -1,0 +1,23 @@
+Fictional classroom document. Exact alarm identifier: ZX-417.
+ZX-417 means the calibration reference image is missing. For the fictional demonstration, select the stored reference image and repeat calibration. ZX-471 means an unrelated network timeout. ZX-147 means the report folder cannot be opened. These are invented identifiers for a retrieval exercise, not real equipment instructions.
+
+Alarm guide purpose
+This guide contains invented alarm identifiers for the classroom inspection system. Its purpose is to distinguish similarly written codes and their associated conditions. It is not a service procedure for real equipment. Copy the complete identifier when recording an event, including the digit order and the hyphen. ZX-417, ZX-471, and ZX-147 share characters but identify different situations. General terms such as reference, report, network, and calibration appear in neighboring documents, so a search result should be checked against the exact code before its explanation is used.
+
+ZX-417: reference image missing
+ZX-417 means the calibration reference image is missing. For the fictional demonstration, select the stored reference image and repeat calibration. The key missing resource is an image used as a calibration reference, not an exported inspection report. A question asking what ZX-417 means should retrieve this explanation directly. The reporting overview may mention saved images or inspection records, but those related terms do not establish the meaning of this alarm. Always preserve the identifier when summarizing this paragraph in another document or answer.
+
+ZX-471: network timeout
+ZX-471 means a network timeout in this invented guide. It concerns communication rather than the missing calibration reference described by ZX-417. A record of this event should identify the communication context and the observed timeout, without silently replacing the code with a familiar looking alarm. This classroom text does not define a universal repair for a real network connection. A model answering a question about ZX-417 should not recommend a networking explanation simply because the query and this paragraph contain several of the same digits.
+
+ZX-147: report folder unavailable
+ZX-147 means the report folder cannot be opened. This is a file destination condition, distinct from the absence of a calibration image or a network timeout. The NX200 overview explains that operators can export an inspection report, but it does not define ZX-147 by itself. A question about report export format belongs to that overview; a question about the exact alarm belongs here. Combining these documents can be useful when the question actually asks about both subjects, but general vocabulary overlap alone is not a reason to merge their meanings.
+
+Recording an alarm for review
+A useful classroom alarm record keeps the displayed code, model identifier, time, and the task being attempted. Describe whether the operator was calibrating, communicating with another component, or opening a report destination. Those contextual details support interpretation without replacing the displayed code. If someone remembers only a set of digits, acknowledge that uncertainty and inspect the original record. Do not choose a code by guessing which explanation sounds most likely. A confident explanation of the wrong identifier is still an incorrect answer.
+
+Similar terminology, different questions
+The calibration guide discusses reference selection and repeated measurements. The reporting overview discusses saved inspection results and export. The limitation manuals discuss material and imaging constraints. All of these can mention an image or an inspection, but their paragraphs answer different questions. When searching for an alarm identifier, exact lexical matching is useful alongside semantic similarity. When searching for a paraphrased workflow, broader meaning may be more helpful. The two retrieval methods therefore offer different signals rather than a universal ranking of which method is best.
+
+Classroom cross-check
+Ask one student to locate the ZX-417 definition and another to locate ZX-471. Have them read the associated conditions aloud with the complete codes. Then ask a third student to distinguish ZX-147 from a question about CSV export. The exercise succeeds when the answer preserves both identifier and meaning, with a source reference to the correct passage. It does not require an invented engineering diagnosis or a lengthy explanation of unrelated equipment. Any missing operational details should remain explicitly unspecified.

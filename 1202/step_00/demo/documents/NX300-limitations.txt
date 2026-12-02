@@ -1,0 +1,23 @@
+Fictional classroom document. NX300 inspection camera: limitations.
+The NX300 cannot inspect surfaces covered by opaque dust. Its infrared module requires a clear line of sight. The NX300 does not record audio. These limitations describe NX300 only, not NX200. This is invented classroom data, not real equipment guidance.
+
+Scope and model identity
+This document describes limitations of the fictional NX300 inspection camera. The NX300 uses an infrared imaging module, as stated in its specification. Its limitations are deliberately different from those of NX200, so the two manuals should be compared with model identifiers intact. This document does not withdraw the transparent-coating capability recorded in the NX300 specification. It explains separate constraints on the scene and the type of information the device records. Similar headings across manuals help readers compare topics without assuming identical answers.
+
+Opaque dust on the inspected surface
+The NX300 cannot inspect surfaces covered by opaque dust. In this classroom example, an obscuring dust layer prevents the underlying surface from being assessed through the expected inspection view. A reviewer should describe that condition as an obstruction limitation, rather than claiming that a saved image demonstrates the hidden surface. This restriction is not the same as the NX200 transparent-coating restriction. An answer that substitutes the NX200 wording for the NX300 wording confuses two model-specific facts even if both appear under a heading called limitations.
+
+Clear line of sight
+The NX300 infrared module requires a clear line of sight. An intervening obstruction can prevent the intended observation from being available in the captured scene. A complete inspection record or a successfully exported result does not remove that requirement. When explaining this limitation, name the model and describe the need for an unobstructed view without inferring unsupported distances, temperatures, or engineering tolerances. Those numerical operating limits are not defined in the supplied classroom specification and must not be invented to make an answer sound more technical.
+
+No audio recording
+The NX300 does not record audio. Its imaging module provides the inspection evidence described in this corpus, and a request for a sound recording goes beyond that capability. A timestamp identifies a record in time; it does not imply the presence of a synchronized microphone recording. Likewise, a review comment describing noise is a person's observation rather than a device-generated audio file. Keep these distinctions explicit when someone asks what the camera can capture. An image record and an audio record are different kinds of evidence.
+
+Capabilities that remain separate
+The NX300 specification states that it can inspect transparent coatings in this fictional example. The limitations above do not authorize a reader to replace that statement with the NX200 material restriction. Conversely, the positive capability does not imply support for viewing through opaque dust or recording sound. A useful answer separates what the device can inspect from the conditions under which its inspection view is available. This distinction makes the answer more precise than a generic statement that a camera has limitations or needs calibration.
+
+Contextual question exercise
+Imagine that a student first asks about the NX200 and then asks what its limitations are. The pronoun refers to NX200 in that exchange. In a second exchange, the student asks about the NX300 and then repeats exactly the same follow-up wording. This time the subject is NX300. The latest question alone contains no model identifier. Searching both questions unchanged can return the same ranking, even though the intended answers differ. A standalone rewritten query makes that missing subject visible to the retrieval system.
+
+Review checklist and evidence boundaries
+For an NX300 limitation answer, check for the opaque-dust restriction, clear-line-of-sight requirement, and absence of audio recording. Compare each statement with this document rather than accepting a source solely because its filename begins with NX. A general calibration paragraph may discuss measurement quality without defining any of these limitations. A reporting paragraph may describe saved records without establishing device capabilities. The reader's task is to select evidence that answers the specific question and to state when the requested fact has not been supplied.
