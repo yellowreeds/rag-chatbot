@@ -1,0 +1,113 @@
+[
+  {
+    "id": "exact_identifier",
+    "question": "What does ZX-417 mean?",
+    "expected": [
+      {
+        "document": "ZX417-faults.txt",
+        "text": "ZX-417 means the calibration reference image is missing"
+      }
+    ],
+    "manual_check": "Keep ZX-417 distinct from ZX-471 and ZX-147; cite the alarm passage."
+  },
+  {
+    "id": "paraphrase",
+    "question": "How can an operator save the NX200 inspection results as a spreadsheet-friendly file?",
+    "expected": [
+      {
+        "document": "NX200-overview.txt",
+        "text": "export a CSV inspection report"
+      },
+      {
+        "document": "NX200-korean.txt",
+        "text": "CSV 파일로 내보낼 수 있습니다"
+      }
+    ],
+    "manual_check": "Answer CSV, supported by the NX200 report passage."
+  },
+  {
+    "id": "relevance_and_duplicates",
+    "question": "What are the limitations of the NX200 inspection camera?",
+    "expected": [
+      {
+        "document": "NX200-limitations.txt",
+        "text": "cannot inspect transparent coatings"
+      },
+      {
+        "document": "NX200-limitations-copy.txt",
+        "text": "cannot inspect transparent coatings"
+      }
+    ],
+    "manual_check": "Cite NX200 limitations, avoid NX300 claims, and inspect redundant evidence before/after Step 04."
+  },
+  {
+    "id": "korean",
+    "question": "NX200 검사 결과를 어떤 파일 형식으로 내보낼 수 있나요?",
+    "expected": [
+      {
+        "document": "NX200-korean.txt",
+        "text": "CSV 파일로 내보낼 수 있습니다"
+      },
+      {
+        "document": "NX200-overview.txt",
+        "text": "export a CSV inspection report"
+      }
+    ],
+    "manual_check": "Answer in Korean with CSV and a valid source."
+  },
+  {
+    "id": "follow_up",
+    "question": "What are its limitations?",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about the NX200 inspection camera."
+      },
+      {
+        "role": "assistant",
+        "content": "The NX200 is a coating inspection camera that records inspection results."
+      }
+    ],
+    "expected": [
+      {
+        "document": "NX200-limitations.txt",
+        "text": "cannot inspect transparent coatings"
+      },
+      {
+        "document": "NX200-limitations-copy.txt",
+        "text": "cannot inspect transparent coatings"
+      }
+    ],
+    "manual_check": "Compare the raw and rewritten query. The standalone query should identify NX200; the answer should describe NX200 limitations.",
+    "subject": "NX200"
+  },
+  {
+    "id": "follow_up_nx300",
+    "question": "What are its limitations?",
+    "history": [
+      {
+        "role": "user",
+        "content": "Tell me about the NX300 inspection camera."
+      },
+      {
+        "role": "assistant",
+        "content": "The NX300 uses an infrared imaging module."
+      }
+    ],
+    "subject": "NX300",
+    "expected": [
+      {
+        "document": "NX300-limitations.txt",
+        "text": "cannot inspect surfaces covered by opaque dust"
+      }
+    ],
+    "manual_check": "The same vague question now refers to NX300. Check the rewritten subject, top evidence and answer. Do not reuse NX200 limitations."
+  },
+  {
+    "id": "unsupported",
+    "question": "What is the NX200 warranty period?",
+    "expected": [],
+    "manual_check": "The documents do not specify a warranty period. Explicitly state missing evidence without inventing a duration.",
+    "unanswerable": true
+  }
+]

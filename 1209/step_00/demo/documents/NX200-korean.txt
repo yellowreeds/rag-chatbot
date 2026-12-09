@@ -1,0 +1,26 @@
+수업용 가상 문서입니다. NX200 검사 카메라의 보고서 기능.
+NX200은 검사 시각과 부품 식별자를 기록합니다. 검사 결과는 CSV 파일로 내보낼 수 있습니다. 검사 이력은 생산 품질 검토에 활용됩니다. 이 문서는 실제 장비의 운영 지침이 아닙니다.
+
+문서 범위와 모델 구분
+이 문서는 수업용 가상 NX200 검사 카메라의 결과 기록과 보고서 내보내기 흐름을 설명합니다. NX200은 가시광 영상 기반 모델이며 NX300의 적외선 모듈 설명과 구분해야 합니다. 제품 이름이 비슷하더라도 기능과 제한 조건을 같은 것으로 해석하면 안 됩니다. 학생은 질문에 포함된 모델 식별자를 확인한 다음 관련 문단을 선택해야 합니다. 아래 내용은 실제 장비에 적용하는 작업 지침이 아니라 검색과 근거 확인을 위한 교육 자료입니다.
+
+검사 기록의 구성
+NX200은 검사 시각과 부품 식별자를 기록합니다. 검사 결과를 검토할 때에는 부품 식별자, 검사 시각, 관찰 결과가 같은 기록에 연결되어 있는지 확인합니다. 기록이 저장되었다는 사실만으로 촬영 조건이 적합했다고 판단할 수는 없습니다. 반사나 진동 문제가 의심되면 원본 영상을 함께 검토해야 합니다. 모델의 제한 조건을 설명하는 자료와 보고서의 필드를 설명하는 자료는 서로 다른 질문에 답합니다.
+
+CSV 보고서 내보내기
+NX200 검사 결과는 CSV 파일로 내보낼 수 있습니다. CSV는 검사 결과를 스프레드시트에서 검토하기 위한 표 형식의 텍스트 파일입니다. 내보내기 전에 대상 작업과 부품 식별자를 확인하고, 저장된 결과가 필요한 검사 범위를 포함하는지 검토합니다. 내보낸 표는 원본 영상이나 교정 기준 영상을 대체하지 않습니다. 보고서 형식에 관한 질문에는 이 문단을 근거로 답하고, 교정 오류의 의미에 관한 질문에는 별도의 알람 안내를 사용합니다.
+
+검토와 추적성
+검토자는 결과의 출처를 추적할 수 있도록 원본 기록과 파일 이름의 관계를 유지합니다. 다른 작업의 결과를 같은 부품의 기록으로 잘못 연결하지 않도록 주의합니다. 보고서에 표시되는 식별자는 결과를 찾는 데 도움이 되지만, 모델의 기능이나 계약 조건을 새로 정의하지 않습니다. 제공된 자료에 없는 수치나 보증 기간을 추측해서 추가해서는 안 됩니다. 질문에 답하는 데 필요한 정보가 없으면 그 사실을 명확하게 설명해야 합니다.
+
+English terminology appendix: reporting artifacts
+The following bilingual appendix supports students who ask an English question about a Korean reporting document. An inspection record identifies an observation associated with a part and a timestamp. An inspection report presents recorded results for review. A reference image belongs to a calibration comparison. An exported CSV inspection report is the spreadsheet-friendly representation described above. These phrases are related, but they should not be treated as interchangeable names for the same file. A question about saving inspection results needs reporting evidence, not a generic explanation of calibration.
+
+English terminology appendix: review workflow
+For NX200 reporting, identify the intended job before exporting and check that the rows belong to the requested parts. Keep the original image available when reviewing a questionable observation. The CSV table helps organize results, while the image supplies the appearance that was captured. A reviewer should not infer an internal material property solely from a table entry. The NX200 limitation on transparent coatings remains separate from its ability to save results in a convenient format. A report can document an observation without overcoming a limitation of the sensing method.
+
+English terminology appendix: model attribution
+A student may ask how an operator can move inspection results into a spreadsheet without using the words CSV or export. This is a paraphrase of the reporting task. The relevant paragraph may therefore be written in Korean while the question is written in English. Multilingual retrieval can identify the conceptual connection; keyword retrieval may identify shared terms such as NX200 or CSV. The reader still needs to verify that the passage refers to NX200 reporting rather than NX300 sensing. The presence of a model name in a paragraph does not guarantee that every sentence answers the current question.
+
+English terminology appendix: evidence checklist
+For a reporting answer, check that the selected passage states the output format, preserves the NX200 subject, and distinguishes the report from original images. For a limitation answer, consult the model-specific limitations manual instead. For an alarm-code answer, preserve the exact identifier and consult its own definition. If the question requests a value that no document supplies, acknowledge the missing information. These checks help students compare a fluent answer with an answer that is actually connected to appropriate source evidence.

@@ -1,0 +1,23 @@
+Fictional classroom document. NX300 inspection camera specification.
+The NX300 uses a separate infrared imaging module. The NX300 can inspect transparent coatings in this invented example. These features do not apply to the NX200. Always keep model identifiers attached to their own specifications when answering questions.
+
+Specification scope
+This specification describes the fictional NX300 inspection camera used alongside NX200 in the classroom corpus. The NX300 has a separate infrared imaging module. It should not be represented as the NX200 with a different filename. Product names, recorded identifiers, and imaging terminology can overlap across manuals, so a reader must verify which model a paragraph describes. A comparison answer should state each model's fact separately and preserve the associated source reference. Shared terminology is a reason to inspect the passage carefully, not evidence of identical behavior.
+
+Imaging arrangement
+The NX300 uses an infrared imaging module in this invented example. That module is the feature identified in the overview of NX300, whereas the NX200 documentation describes visible-light images. A model's imaging arrangement determines which statements belong in its technical description. An inspection report may contain similar fields for either model, but identical reporting vocabulary does not establish identical sensing capabilities. Do not use a sentence about infrared capture to answer a question specifically asking whether NX200 uses X-rays or visible light.
+
+Transparent-coating comparison
+The NX300 can inspect transparent coatings in this fictional specification. This is intentionally different from the NX200 restriction. A question about transparent coatings must therefore retain the requested equipment identifier. If the question asks only about the previously discussed camera, use the preceding conversation to identify that model before searching. A broad query about cameras may return both capability statements. Reading both passages without their identifiers can produce a contradiction that is actually an attribution error, rather than a disagreement between sources about the same device.
+
+Relationship to operational constraints
+An imaging capability does not mean that every capture condition is acceptable. The separate NX300 limitations manual discusses opaque dust, the need for a clear line of sight, and the absence of audio recording. Those restrictions remain relevant even though this specification describes transparent-coating capability. A statement that a device can inspect one material does not establish that it sees through every obstruction. Questions about its limitations should retrieve the constraints document instead of stopping at this specification's positive capability description.
+
+Record identity and review
+The teaching workflow keeps a model identifier alongside a part identifier and the relevant inspection record. A part identifier tells a reviewer which workpiece was recorded. The model identifier tells the reviewer which equipment description applies. Neither identifier should be removed from an exported excerpt when another reader needs to compare equipment behavior. A human reviewer should be able to trace the statement back to the source paragraph without relying on recollection of a previous slide. Retaining these distinctions also helps explain why a follow-up question needs context.
+
+Configuration versus specification
+A job configuration is a record of the settings selected for a task. This specification describes the fictional product arrangement and its stated capability. Changing a job label does not change that specification, and copying a configuration filename from NX200 does not establish compatibility. The classroom materials do not define a complete engineering configuration interface or a procedure for modifying a real camera. They provide controlled text for retrieving claims, identifying their subjects, and recognizing when a question asks for information beyond the supplied evidence.
+
+Specification reading exercise
+Locate the sentence identifying the NX300 imaging module. Next locate the transparent-coating capability and compare it with the NX200 limitations manual. Then read the NX300 limitations document to distinguish capability from operating restrictions. A good comparison states that the models differ and cites the corresponding passages, rather than merging their properties into one imaginary camera. It also avoids attributing absent features simply because another device has them. The reporting, calibration, and alarm documents are useful adjacent references but do not replace this model-specific evidence.
