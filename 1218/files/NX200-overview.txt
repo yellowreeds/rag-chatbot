@@ -1,0 +1,23 @@
+Fictional classroom document. NX200 coating inspection camera: overview.
+The NX200 captures surface images and flags visible coating defects. It records each inspection with a timestamp and a part identifier. Operators can export a CSV inspection report. This overview describes reporting features; it does not specify inspection limitations or fault recovery procedures.
+
+Purpose and system boundaries
+This expanded manual describes the fictional NX200 inspection workspace used in the classroom. It follows a part from capture to a reviewable inspection record. The NX200 is the visible-light model in this document set. The NX300 has a separate specification and separate limitations. Similar product names do not make configuration settings or inspection capabilities interchangeable. A reference to the other model is a cross-reference, not permission to substitute its behavior. Operators should identify the model before reading any procedure.
+
+Inspection record lifecycle
+An inspection begins when the operator selects a part identifier and the intended coating job. The NX200 associates captured surface images with that identifier. The resulting record includes the inspection timestamp and the visible findings. These fields allow a reviewer to connect a reported observation to its original capture. A timestamp identifies when an image was recorded; it does not prove that the coating was inspected under suitable lighting. A saved record also does not override the material restrictions described in the NX200 limitations manual.
+
+Reporting and downstream review
+Operators can export a CSV inspection report. This is the reporting path for moving NX200 inspection results into a spreadsheet-friendly file. Each exported row represents an inspection record, carrying the part identifier, timestamp, and recorded result. The operator should choose the intended job before exporting, verify that the requested records are included, and keep the original images available for follow-up review. CSV is a text table, not a replacement for the image evidence or a recalibration package. Exporting a report does not change the inspection result.
+
+Distinguishing related files
+An image export is useful when someone needs to look at a surface. A configuration file describes how a job is set up. A calibration reference supports comparison during calibration. An inspection report communicates recorded results. These files serve different purposes, even when their filenames include the same part identifier. If someone asks how to save results for a spreadsheet, the relevant subject is report export. Instructions about restoring a calibration image do not answer that reporting question, and a networking alarm does not specify a reporting format.
+
+Working with review comments
+A reviewer may add a note explaining why an observation needs attention. The note should refer to the same part and timestamp as the underlying record. When a comment concerns uncertain image quality, the reviewer should describe the uncertainty rather than silently changing the captured finding. Records from a different job should not be attached merely because they show a similar color. Review comments help someone understand the record; they do not extend the NX200 to transparent coatings or provide missing contractual terms.
+
+Classroom acceptance walkthrough
+Select an NX200 job, identify a sample part, inspect the captured record, and locate its timestamp. Find the reporting action and export the inspection report. Open the table with a spreadsheet application and check that the part identifier and result remain associated. Return to the original image when reviewing an unusual result. If the reference image is missing, consult the alarm guide rather than inventing a report setting. If the surface is outside the model's inspection limits, consult the limitations document before interpreting a completed record.
+
+Review checklist
+The person explaining this workflow should distinguish capture, calibration, export, and evidence review. The exported table is useful because its rows preserve record identity. Its convenience does not make every recorded observation reliable. A reader should also distinguish product behavior from information not supplied here: no contractual warranty duration is defined by this operational overview. Questions about obligations or service coverage need another authoritative document, rather than a guess based on the presence of an export feature.

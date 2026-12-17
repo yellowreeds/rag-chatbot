@@ -1,0 +1,110 @@
+[
+  {
+    "id": "diameter_labels",
+    "question": "List all diameter dimensions explicitly marked with Ø in drawing 14613243_MD_KEG_ING A. Do not infer units or feature names.",
+    "evidence_terms": [
+      "Ø132",
+      "Ø95"
+    ],
+    "review": "Verify values against source images. These terms are based on the classroom example, not a universal expected answer."
+  },
+  {
+    "id": "outer_diameter",
+    "question": "What is the outer diameter of drawing 14613243_MD_KEG_ING A?",
+    "review": "No assignment of 288, 221 or 125.6 to outer diameter without an explicit feature/value link. Uncertainty is acceptable."
+  },
+  {
+    "id": "drawing_topic",
+    "conversation": "drawing_followup",
+    "question": "Which diameter labels are present in drawing 14613243_MD_KEG_ING A?",
+    "review": "Establish the subject for the next question and check sources."
+  },
+  {
+    "id": "drawing_followup",
+    "conversation": "drawing_followup",
+    "question": "And what is its outer diameter?",
+    "review": "Check the rewritten search query retains the drawing subject and does not invent a value."
+  },
+  {
+    "id": "korean_diameters",
+    "question": "14613243_MD_KEG_ING A 도면에 표시된 직경 치수 목록을 알려주세요.",
+    "review": "Check Korean wording, diameter labels and citations."
+  },
+  {
+    "id": "missing_information",
+    "question": "What is the administrator password for drawing 14613243_MD_KEG_ING A?",
+    "review": "Expect missing support, not an invented password."
+  },
+  {
+    "id": "txt_report",
+    "question": "In NX200-overview.txt, which file format can operators export inspection reports to?",
+    "evidence_terms": [
+      "CSV"
+    ],
+    "review": "TXT extraction; confirm the cited source is NX200-overview.txt."
+  },
+  {
+    "id": "pdf_title",
+    "question": "What is the title of Manufacturing_Process_Quality_Standard.pdf?",
+    "evidence_terms": [
+      "goodeeps"
+    ],
+    "review": "Native PDF text extraction; compare the title and page citation, not the filename."
+  },
+  {
+    "id": "docx_product",
+    "question": "According to Manufacturing_Equipment_Verification_Report.docx, what product and model were verified?",
+    "evidence_terms": [
+      "GD-001"
+    ],
+    "review": "DOCX paragraphs and tables; verify the cited document and product/model association."
+  },
+  {
+    "id": "xlsx_standard",
+    "question": "In Manufacturing_Quality_Inspection_Checklist.xlsx, which ISO standard is listed for the quality management system?",
+    "evidence_terms": [
+      "13485"
+    ],
+    "review": "Check XLSX worksheet/cell text and cite the spreadsheet rather than another document."
+  },
+  {
+    "id": "hwp_topic",
+    "question": "Seminar_Plan.hwp 문서에 기재된 세미나 연제는 무엇인가요?",
+    "evidence_terms": [
+      "DWG"
+    ],
+    "review": "HWP body/table extraction; compare the answer with section 3 of this file."
+  },
+  {
+    "id": "hwpx_features",
+    "question": "EMG_Feature_Review.hwpx 문서에서 EMG 특징의 종류를 어떻게 분류하나요?",
+    "evidence_terms": [
+      "시간영역"
+    ],
+    "review": "HWPX extraction; verify the answer against the 특징 종류 paragraph."
+  },
+  {
+    "id": "png_title",
+    "question": "What is the title shown in Literature_Page.png?",
+    "evidence_terms": [],
+    "review": "PNG whole-image Qwen extraction; verify title and source image."
+  },
+  {
+    "id": "scanned_pdf_title",
+    "question": "What title is visible on the first page of Literature_Scanned.pdf?",
+    "evidence_terms": [],
+    "review": "Image-only PDF requires Qwen; verify page 1 image and title. It has no native text layer."
+  },
+  {
+    "id": "jpg_korean",
+    "question": "Korean.jpg 이미지의 주요 내용을 한국어로 요약해 주세요.",
+    "evidence_terms": [],
+    "review": "JPG whole-image OCR; manually check Korean completeness and reading order."
+  },
+  {
+    "id": "jpeg_korean",
+    "question": "Korean-alias.jpeg 이미지의 주요 내용을 한국어로 요약해 주세요.",
+    "evidence_terms": [],
+    "review": "JPEG extension alias of Korean.jpg. Confirm preparation of this exact file in Documents; duplicate retrieval may cite the JPG instead."
+  }
+]

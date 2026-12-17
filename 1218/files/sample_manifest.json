@@ -1,0 +1,95 @@
+{
+  "samples": [
+    {
+      "file": "Manufacturing_Process_Quality_Standard.pdf",
+      "source": "/Users/ariawahyutama/.codex/.chatgpt-projects/g-p-6aaa39ff730c8191b517d158324c851f/precision-ai-copilot/resources/Manufacturing_Process_Quality_Standard.pdf",
+      "bytes": 304408,
+      "sha256": "72fbcdaf3e83aa286b52a66a2c6e5d961110bf372665214b75c84ecd07e15b49"
+    },
+    {
+      "file": "Manufacturing_Equipment_Verification_Report.docx",
+      "source": "/Users/ariawahyutama/.codex/.chatgpt-projects/g-p-6aaa39ff730c8191b517d158324c851f/precision-ai-copilot/resources/Manufacturing_Equipment_Verification_Report.docx",
+      "bytes": 146486,
+      "sha256": "20ad0fdf684174530cccdcd6693c901fac6f81b7026d6a29035e328efd339070"
+    },
+    {
+      "file": "Manufacturing_Quality_Inspection_Checklist.xlsx",
+      "source": "/Users/ariawahyutama/.codex/.chatgpt-projects/g-p-6aaa39ff730c8191b517d158324c851f/precision-ai-copilot/resources/Manufacturing_Quality_Inspection_Checklist.xlsx",
+      "bytes": 12808,
+      "sha256": "441ce827307dc9f176a06268c73213d3ac8875b37102db38c65442f31b6e9d96"
+    },
+    {
+      "file": "NX200-overview.txt",
+      "source": "/Users/ariawahyutama/.codex/.chatgpt-projects/g-p-6aaa39ff730c8191b517d158324c851f/rag-class/1202/step_00/demo/documents/NX200-overview.txt",
+      "bytes": 4491,
+      "sha256": "4554beead5664fc2eb184ba81da8e7daf4e9f0851ba50b01dea5e6e307072176"
+    },
+    {
+      "file": "Seminar_Plan.hwp",
+      "source": "/Users/ariawahyutama/.codex/.chatgpt-projects/g-p-6aaa39ff730c8191b517d158324c851f/plan/01_전문가세미나개최 계획서(12월18일-아리아박사).hwp",
+      "bytes": 349184,
+      "sha256": "a7352d470346d24b496b36b5ace05da3992befa750ff6788b710d9d45d6fb378"
+    },
+    {
+      "file": "EMG_Feature_Review.hwpx",
+      "source": "/Users/ariawahyutama/Documents/Miraclare/Balansee/논문 리뷰02_EMG 신호특성추출.hwpx",
+      "bytes": 2381217,
+      "sha256": "934a9ded79aae868cbc5efbe4395ba454d06015470ca8e1ea53af757ab98d214"
+    },
+    {
+      "file": "Korean-alias.jpeg",
+      "source": "/Users/ariawahyutama/.codex/.chatgpt-projects/g-p-6aaa39ff730c8191b517d158324c851f/rag-class/1218/files/Korean.jpg",
+      "bytes": 901630,
+      "sha256": "30404f9ae40491274121cd05fcaf227dde2cdc1662dfee561e202fd0fde26072"
+    },
+    {
+      "file": "Literature_Page.png",
+      "source": "First page of Manufacturing_Process_Quality_Standard.pdf, rasterized at 144 DPI",
+      "bytes": 586922,
+      "sha256": "8fa3b168a0a4c881be24fc1d29ecac17ad48cb97bcd54996587721fb76f0a019"
+    },
+    {
+      "file": "Literature_Scanned.pdf",
+      "source": "First page of Manufacturing_Process_Quality_Standard.pdf, rasterized at 144 DPI",
+      "bytes": 586147,
+      "sha256": "4bdda0e6131b7b1f456ce82228ce5afa858fa157a060ec24ba7c0beff1bca8f4"
+    }
+  ],
+  "local_checks": [
+    {
+      "file": "Manufacturing_Process_Quality_Standard.pdf",
+      "native_characters": 6385,
+      "text_excerpt": "goodeeps Bruxism Severity Classification Research Papers \n \n1. Summary of Supporting Literature: \na. Ozawa, A., Suzuki, Y., Okura, K., Tajima, T., Taniwaki, T.,"
+    },
+    {
+      "file": "Manufacturing_Equipment_Verification_Report.docx",
+      "native_characters": 6439,
+      "text_excerpt": "Technical Verification Report\nDevelopment of an AI-based Sleep Bruxism Monitoring Product\n“Future Dental Implant-type Digital Medical Device Development Infrast"
+    },
+    {
+      "file": "Manufacturing_Quality_Inspection_Checklist.xlsx",
+      "native_characters": 7172,
+      "text_excerpt": "Worksheet: Checklist MD\nRow 2 | A2: Checklist for import License (MD-15) Medical Device\nRow 3 | A3: S. No. | B3: Documents | C3: Responsibility | D3: Comments\nR"
+    },
+    {
+      "file": "NX200-overview.txt",
+      "native_characters": 4490,
+      "text_excerpt": "Fictional classroom document. NX200 coating inspection camera: overview.\nThe NX200 captures surface images and flags visible coating defects. It records each in"
+    },
+    {
+      "file": "Seminar_Plan.hwp",
+      "native_characters": 716,
+      "text_excerpt": "[서식]학회·세미나 개최 계획서\n\n학회·세미나 개최 계획서\n\n\n\n1. 사업명\n\nLLM-RAG 기반 제조기술 AI Copilot 개발\n\n2. 개최 목적\n\n참여 연구원의 AI Copilot 개발 실무 역량 강화\n\n3. 연제\n\nDWG 도면 기반 RAG 챗봇 연동 및 성능 검증\n\n4. 연사 인"
+    },
+    {
+      "file": "EMG_Feature_Review.hwpx",
+      "native_characters": 6611,
+      "text_excerpt": "논문 리뷰 – 근전도 02: EMG 신호 특징 추출\nTitle:\nEMG 신호 분류의 특징 축소와 선정\n전 문 연 구 위 원 김 길 창(gckim001@reseat.re.kr)\nCitation:\n1. 첨단기술정보분석,  ReSEAT 프로그램(http://www.reseat.re.kr), "
+    },
+    {
+      "file": "Literature_Scanned.pdf",
+      "native_characters": 0,
+      "image_count": 1
+    }
+  ]
+}
